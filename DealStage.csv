@@ -1,0 +1,6 @@
+DealStageKey,StageName,StageOrder,IsClosedStage
+1,Lead,1,0
+2,Qualified,2,0
+3,Negotiation,3,0
+4,Won,4,1
+5,Lost,5,0

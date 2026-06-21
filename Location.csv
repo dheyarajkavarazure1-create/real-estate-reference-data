@@ -1,0 +1,151 @@
+LocationKey,City,Region,Country,State,ZipCode,Latitude,Longitude,MSA
+1,Miami,South,USA,TX,19963,28.20112,-94.672266,Miami Metropolitan Area
+2,Seattle,West,USA,CA,54642,31.965151,-70.491745,Seattle Metropolitan Area
+3,Chicago,Midwest,USA,CA,89320,30.811679,-94.729658,Chicago Metropolitan Area
+4,Dallas,South,USA,NC,90460,28.545294,-83.133543,Dallas Metropolitan Area
+5,San Francisco,West,USA,CA,88067,34.731943,-82.959777,San Francisco Metropolitan Area
+6,Seattle,West,USA,CA,61996,33.670789,-100.166205,Seattle Metropolitan Area
+7,Boston,Northeast,USA,CA,52778,35.328535,-112.198736,Boston Metropolitan Area
+8,Houston,South,USA,TX,13883,38.752479,-101.041647,Houston Metropolitan Area
+9,Dallas,South,USA,NC,93115,38.391612,-84.25661,Dallas Metropolitan Area
+10,Seattle,West,USA,WA,45825,37.29045,-88.701728,Seattle Metropolitan Area
+11,Detroit,Midwest,USA,CA,69054,46.240402,-110.633292,Detroit Metropolitan Area
+12,Detroit,Midwest,USA,CA,74304,45.001576,-76.760268,Detroit Metropolitan Area
+13,Houston,South,USA,FL,39902,34.620916,-122.259559,Houston Metropolitan Area
+14,Seattle,West,USA,WA,56636,25.845599,-109.807978,Seattle Metropolitan Area
+15,Dallas,South,USA,TX,82487,47.273845,-77.44122,Dallas Metropolitan Area
+16,Chicago,Midwest,USA,CA,59207,41.137589,-119.302918,Chicago Metropolitan Area
+17,San Francisco,West,USA,NV,66603,43.68283,-77.274315,San Francisco Metropolitan Area
+18,New York,Northeast,USA,CA,34345,38.657859,-117.661155,New York Metropolitan Area
+19,Miami,South,USA,TX,99088,46.031229,-80.157999,Miami Metropolitan Area
+20,Miami,South,USA,NC,86791,27.515497,-112.666579,Miami Metropolitan Area
+21,New York,Northeast,USA,CA,96595,30.709312,-84.168899,New York Metropolitan Area
+22,Los Angeles,West,USA,OR,59816,40.287959,-86.786786,Los Angeles Metropolitan Area
+23,New York,Northeast,USA,CA,21232,28.825785,-77.50337,New York Metropolitan Area
+24,New York,Northeast,USA,CA,91083,39.091592,-91.045863,New York Metropolitan Area
+25,Houston,South,USA,NC,48715,37.954067,-100.878979,Houston Metropolitan Area
+26,Dallas,South,USA,GA,42302,39.835718,-90.727835,Dallas Metropolitan Area
+27,Houston,South,USA,GA,19634,39.875103,-81.618137,Houston Metropolitan Area
+28,Los Angeles,West,USA,OR,20752,47.236656,-80.069387,Los Angeles Metropolitan Area
+29,Dallas,South,USA,GA,45123,32.626724,-80.506213,Dallas Metropolitan Area
+30,Chicago,Midwest,USA,CA,30214,43.313314,-93.215985,Chicago Metropolitan Area
+31,Boston,Northeast,USA,CA,59807,27.436725,-95.256837,Boston Metropolitan Area
+32,New York,Northeast,USA,CA,93086,27.267951,-91.769685,New York Metropolitan Area
+33,Houston,South,USA,NC,30221,30.106025,-114.907622,Houston Metropolitan Area
+34,Chicago,Midwest,USA,CA,61068,42.17762,-71.133992,Chicago Metropolitan Area
+35,New York,Northeast,USA,CA,51507,37.833849,-108.197726,New York Metropolitan Area
+36,New York,Northeast,USA,CA,57277,40.816281,-93.072279,New York Metropolitan Area
+37,Houston,South,USA,GA,23965,30.08373,-72.570543,Houston Metropolitan Area
+38,New York,Northeast,USA,CA,21995,33.60475,-96.221591,New York Metropolitan Area
+39,New York,Northeast,USA,CA,10680,35.650454,-75.391614,New York Metropolitan Area
+40,Detroit,Midwest,USA,CA,50405,40.629776,-79.980231,Detroit Metropolitan Area
+41,New York,Northeast,USA,CA,68292,40.880058,-116.678199,New York Metropolitan Area
+42,Miami,South,USA,FL,57175,28.467133,-83.494917,Miami Metropolitan Area
+43,Detroit,Midwest,USA,CA,45358,47.947163,-101.773804,Detroit Metropolitan Area
+44,Houston,South,USA,NC,23399,36.103735,-120.798562,Houston Metropolitan Area
+45,Los Angeles,West,USA,OR,27367,31.794941,-109.024529,Los Angeles Metropolitan Area
+46,San Francisco,West,USA,WA,21442,46.172594,-88.581601,San Francisco Metropolitan Area
+47,Detroit,Midwest,USA,CA,34561,26.97466,-86.122968,Detroit Metropolitan Area
+48,San Francisco,West,USA,OR,66489,44.120308,-116.834694,San Francisco Metropolitan Area
+49,San Francisco,West,USA,WA,68830,41.793467,-116.102854,San Francisco Metropolitan Area
+50,Los Angeles,West,USA,NV,83005,33.011559,-106.606778,Los Angeles Metropolitan Area
+51,Miami,South,USA,TX,82710,32.890534,-110.632044,Miami Metropolitan Area
+52,Dallas,South,USA,NC,77166,43.03821,-78.447995,Dallas Metropolitan Area
+53,Boston,Northeast,USA,CA,63483,36.985641,-102.794159,Boston Metropolitan Area
+54,Los Angeles,West,USA,OR,23538,33.010907,-116.322732,Los Angeles Metropolitan Area
+55,New York,Northeast,USA,CA,13442,27.24533,-89.850293,New York Metropolitan Area
+56,Detroit,Midwest,USA,CA,21746,41.605861,-90.098108,Detroit Metropolitan Area
+57,Houston,South,USA,NC,56388,35.406285,-103.740694,Houston Metropolitan Area
+58,New York,Northeast,USA,CA,82642,26.54501,-119.922121,New York Metropolitan Area
+59,New York,Northeast,USA,CA,22198,26.02771,-81.091674,New York Metropolitan Area
+60,Miami,South,USA,TX,88240,41.347917,-82.480251,Miami Metropolitan Area
+61,Detroit,Midwest,USA,CA,88386,25.519458,-102.246058,Detroit Metropolitan Area
+62,San Francisco,West,USA,NV,52523,32.890793,-83.510671,San Francisco Metropolitan Area
+63,Houston,South,USA,TX,60493,27.515342,-86.486005,Houston Metropolitan Area
+64,San Francisco,West,USA,CA,11617,43.401153,-76.624863,San Francisco Metropolitan Area
+65,Houston,South,USA,FL,48253,46.388216,-99.446435,Houston Metropolitan Area
+66,Los Angeles,West,USA,CA,64238,42.031258,-97.645598,Los Angeles Metropolitan Area
+67,San Francisco,West,USA,CA,60829,36.86786,-92.574401,San Francisco Metropolitan Area
+68,Los Angeles,West,USA,CA,21101,37.693937,-77.078981,Los Angeles Metropolitan Area
+69,Boston,Northeast,USA,CA,83339,32.612762,-78.252964,Boston Metropolitan Area
+70,Boston,Northeast,USA,CA,41816,34.806496,-118.97035,Boston Metropolitan Area
+71,Los Angeles,West,USA,WA,84967,35.627246,-71.503884,Los Angeles Metropolitan Area
+72,Detroit,Midwest,USA,CA,78302,43.348383,-89.718611,Detroit Metropolitan Area
+73,Boston,Northeast,USA,CA,32227,39.484487,-86.346395,Boston Metropolitan Area
+74,San Francisco,West,USA,CA,99825,29.286899,-78.094263,San Francisco Metropolitan Area
+75,Chicago,Midwest,USA,CA,59903,40.118082,-81.033392,Chicago Metropolitan Area
+76,New York,Northeast,USA,CA,32216,34.098395,-102.523343,New York Metropolitan Area
+77,Chicago,Midwest,USA,CA,28198,41.959932,-71.721057,Chicago Metropolitan Area
+78,Seattle,West,USA,CA,45247,45.31124,-79.458227,Seattle Metropolitan Area
+79,Miami,South,USA,NC,49469,35.340225,-97.285393,Miami Metropolitan Area
+80,Chicago,Midwest,USA,CA,45180,34.879715,-106.565282,Chicago Metropolitan Area
+81,Miami,South,USA,FL,74634,25.102351,-108.685974,Miami Metropolitan Area
+82,Dallas,South,USA,FL,29127,29.94031,-94.445231,Dallas Metropolitan Area
+83,Detroit,Midwest,USA,CA,18292,31.401931,-116.94791,Detroit Metropolitan Area
+84,Seattle,West,USA,CA,31916,41.186474,-77.969181,Seattle Metropolitan Area
+85,San Francisco,West,USA,CA,66973,43.308185,-81.431603,San Francisco Metropolitan Area
+86,San Francisco,West,USA,OR,46170,38.279002,-75.715648,San Francisco Metropolitan Area
+87,Dallas,South,USA,GA,65194,43.388554,-82.838283,Dallas Metropolitan Area
+88,Seattle,West,USA,CA,49289,37.348447,-121.519082,Seattle Metropolitan Area
+89,New York,Northeast,USA,CA,73469,33.41324,-90.186306,New York Metropolitan Area
+90,Seattle,West,USA,WA,20082,29.532708,-78.818082,Seattle Metropolitan Area
+91,New York,Northeast,USA,CA,57333,27.620964,-123.120807,New York Metropolitan Area
+92,Boston,Northeast,USA,CA,42990,40.426133,-73.810625,Boston Metropolitan Area
+93,Boston,Northeast,USA,CA,42321,36.258132,-115.46889,Boston Metropolitan Area
+94,Detroit,Midwest,USA,CA,91924,47.216077,-99.348021,Detroit Metropolitan Area
+95,Seattle,West,USA,WA,74985,32.208295,-70.440735,Seattle Metropolitan Area
+96,Chicago,Midwest,USA,CA,87831,33.938703,-100.898838,Chicago Metropolitan Area
+97,New York,Northeast,USA,CA,90828,34.028512,-70.23252,New York Metropolitan Area
+98,Dallas,South,USA,GA,35630,27.627338,-74.89201,Dallas Metropolitan Area
+99,Houston,South,USA,NC,70012,33.095653,-76.364021,Houston Metropolitan Area
+100,San Francisco,West,USA,CA,24021,35.530793,-107.699263,San Francisco Metropolitan Area
+101,Boston,Northeast,USA,CA,27758,28.968133,-76.781138,Boston Metropolitan Area
+102,Los Angeles,West,USA,NV,49932,40.492544,-76.663868,Los Angeles Metropolitan Area
+103,Seattle,West,USA,NV,10887,43.414108,-118.959641,Seattle Metropolitan Area
+104,Seattle,West,USA,WA,61864,46.129699,-104.536489,Seattle Metropolitan Area
+105,Detroit,Midwest,USA,CA,53544,38.573872,-119.549291,Detroit Metropolitan Area
+106,Chicago,Midwest,USA,CA,91289,40.458532,-88.116524,Chicago Metropolitan Area
+107,San Francisco,West,USA,CA,59792,32.203272,-88.958795,San Francisco Metropolitan Area
+108,Miami,South,USA,FL,53193,30.487173,-121.203487,Miami Metropolitan Area
+109,New York,Northeast,USA,CA,67700,27.689825,-90.217369,New York Metropolitan Area
+110,Boston,Northeast,USA,CA,53874,33.58604,-84.796628,Boston Metropolitan Area
+111,New York,Northeast,USA,CA,66441,28.251246,-83.217464,New York Metropolitan Area
+112,Seattle,West,USA,NV,95332,33.934655,-100.821529,Seattle Metropolitan Area
+113,Seattle,West,USA,NV,87908,38.717794,-119.075244,Seattle Metropolitan Area
+114,Dallas,South,USA,FL,27842,38.220539,-118.860081,Dallas Metropolitan Area
+115,Los Angeles,West,USA,CA,49378,34.729892,-112.475256,Los Angeles Metropolitan Area
+116,Los Angeles,West,USA,WA,52030,36.193415,-119.791309,Los Angeles Metropolitan Area
+117,Houston,South,USA,FL,89064,37.359723,-91.941307,Houston Metropolitan Area
+118,Dallas,South,USA,NC,36326,46.140703,-95.95001,Dallas Metropolitan Area
+119,San Francisco,West,USA,NV,72784,46.405984,-99.966389,San Francisco Metropolitan Area
+120,Detroit,Midwest,USA,CA,51180,28.9844,-123.564621,Detroit Metropolitan Area
+121,Chicago,Midwest,USA,CA,33283,28.837907,-105.446996,Chicago Metropolitan Area
+122,Dallas,South,USA,FL,62198,31.6432,-117.487936,Dallas Metropolitan Area
+123,San Francisco,West,USA,WA,51830,29.303267,-77.541624,San Francisco Metropolitan Area
+124,Dallas,South,USA,TX,48200,44.36566,-86.522326,Dallas Metropolitan Area
+125,Boston,Northeast,USA,CA,92955,39.24643,-98.204187,Boston Metropolitan Area
+126,San Francisco,West,USA,OR,74357,44.907011,-111.636869,San Francisco Metropolitan Area
+127,Dallas,South,USA,FL,85481,46.892365,-119.176122,Dallas Metropolitan Area
+128,Seattle,West,USA,CA,41775,36.146005,-80.478331,Seattle Metropolitan Area
+129,Dallas,South,USA,GA,52714,29.487955,-118.427117,Dallas Metropolitan Area
+130,Houston,South,USA,FL,59290,33.830716,-104.151669,Houston Metropolitan Area
+131,San Francisco,West,USA,WA,46739,37.916388,-107.840212,San Francisco Metropolitan Area
+132,Detroit,Midwest,USA,CA,61502,40.020604,-103.333063,Detroit Metropolitan Area
+133,Los Angeles,West,USA,CA,57843,34.41009,-80.078132,Los Angeles Metropolitan Area
+134,New York,Northeast,USA,CA,24927,36.309695,-76.777146,New York Metropolitan Area
+135,San Francisco,West,USA,WA,83905,41.333275,-89.354888,San Francisco Metropolitan Area
+136,Detroit,Midwest,USA,CA,36188,35.20859,-87.434598,Detroit Metropolitan Area
+137,Boston,Northeast,USA,CA,87624,28.84683,-120.305773,Boston Metropolitan Area
+138,Boston,Northeast,USA,CA,81516,38.004149,-93.582274,Boston Metropolitan Area
+139,Los Angeles,West,USA,WA,33583,43.30526,-91.042761,Los Angeles Metropolitan Area
+140,Chicago,Midwest,USA,CA,99353,30.072179,-115.137706,Chicago Metropolitan Area
+141,Dallas,South,USA,NC,82102,25.751987,-105.035863,Dallas Metropolitan Area
+142,Boston,Northeast,USA,CA,13527,30.171399,-112.495006,Boston Metropolitan Area
+143,Miami,South,USA,NC,70505,31.639417,-83.593483,Miami Metropolitan Area
+144,Detroit,Midwest,USA,CA,37479,42.957025,-74.325717,Detroit Metropolitan Area
+145,Miami,South,USA,FL,67469,38.009961,-90.731895,Miami Metropolitan Area
+146,Houston,South,USA,GA,48185,42.768596,-100.111271,Houston Metropolitan Area
+147,Dallas,South,USA,FL,19064,36.392207,-112.268787,Dallas Metropolitan Area
+148,Los Angeles,West,USA,CA,63627,36.748538,-75.583981,Los Angeles Metropolitan Area
+149,San Francisco,West,USA,NV,98208,38.172423,-116.43929,San Francisco Metropolitan Area
+150,Houston,South,USA,TX,75444,31.161445,-117.34951,Houston Metropolitan Area
